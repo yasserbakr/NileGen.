@@ -1,0 +1,501 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NileGen | Life from the Nile - Molecular Biology Kits</title>
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+    
+    <!-- FontAwesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <!-- Link to external CSS -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <header>
+        <div class="container nav-container">
+            <a href="#" class="logo">
+                <!-- Logo Image in Header -->
+                <img src="img/final_logo-no bg.png" alt="NileGen Logo">
+                <div class="logo-text">
+                    NileGen.
+                    <span class="logo-tagline">Life from the Nile</span>
+                </div>
+            </a>
+
+            <nav class="nav-links">
+                <a href="#home">Home</a>
+                <a href="#products">Products</a>
+                <a href="#lab-tools">Tools</a>
+                <a href="#technology">Technology</a>
+                <a href="#about">About Us</a>
+                <a href="#contact">Support</a>
+            </nav>
+
+            <div class="nav-cta">
+                <a href="#contact" class="btn btn-primary">Request Quote</a>
+            </div>
+
+            <div class="mobile-menu-btn">
+                <i class="fa-solid fa-bars"></i>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="container hero-grid">
+            <div class="hero-content">
+                <h1>Where the Nile Flows, <span>Genetics Grows.</span></h1>
+                <p>Premium DNA & RNA extraction kits engineered in Egypt. Merging the heritage of the Nile with the future of molecular biology.</p>
+                <div class="hero-buttons">
+                    <a href="#products" class="btn btn-primary">Explore Kits</a>
+                    <a href="#lab-tools" class="btn btn-outline">Use Our Tools</a>
+                </div>
+            </div>
+
+            <!-- ANIMATION VISUAL -->
+            <div class="hero-visual">
+                <div class="logo-animation-wrapper">
+                    <!-- Background Glow Blob -->
+                    <div class="glow-blob"></div>
+                    
+                    <!-- Orbit Rings -->
+                    <div class="orbit-ring-3"></div> <!-- Dashed Outer -->
+                    <div class="orbit-ring-2"></div> <!-- Blue Medium -->
+                    <div class="orbit-ring-1"></div> <!-- Cyan Inner -->
+                    
+                    <!-- The Static Floating Logo -->
+                    <img src="img/final_logo-no circle.png" alt="NileGen Logo Animated" class="hero-logo-img">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="section-padding features">
+        <div class="container">
+            <div class="section-title">
+                <h2>Why Choose NileGen?</h2>
+                <p>Optimized for consistency, purity, and performance in every assay.</p>
+            </div>
+            
+            <div class="features-grid">
+                <article class="feature-card">
+                    <div class="icon-box"><i class="fa-solid fa-dna"></i></div>
+                    <h3>Ultra-High Purity</h3>
+                    <p>Our extraction enzymes are rigorously tested to ensure OD260/280 ratios ideal for sensitive downstream applications.</p>
+                </article>
+                <article class="feature-card">
+                    <div class="icon-box"><i class="fa-solid fa-vial"></i></div>
+                    <h3>Stable Formulation</h3>
+                    <p>Engineered to withstand varying temperature conditions, ensuring your kits arrive ready to perform.</p>
+                </article>
+                <article class="feature-card">
+                    <div class="icon-box"><i class="fa-solid fa-bolt"></i></div>
+                    <h3>Rapid Protocols</h3>
+                    <p>Save time with streamlined workflows that reduce hands-on time without compromising yield.</p>
+                </article>
+                <article class="feature-card">
+                    <div class="icon-box"><i class="fa-solid fa-globe"></i></div>
+                    <h3>Sustainability</h3>
+                    <p>Committed to eco-friendly packaging and responsible sourcing, mirroring the vitality of the Nile.</p>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- Product Showcase Section -->
+    <section id="products" class="section-padding products">
+        <div class="container">
+           <div class="section-title">
+                <h2>Our Molecular Solutions</h2>
+                <p>High-purity extraction kits optimized for Egyptian research needs. Select a category to explore specifications.</p>
+            </div>
+
+            <!-- Filter Buttons -->
+            <div class="filter-buttons">
+                <button class="filter-btn active" data-filter="all">All Kits</button>
+                <button class="filter-btn" data-filter="dna">DNA Extraction</button>
+                <button class="filter-btn" data-filter="rna">RNA Isolation</button>
+                <button class="filter-btn" data-filter="pcr">PCR Reagents</button>
+            </div>
+
+            <!-- Product Grid -->
+            <div class="product-grid">
+                
+                <!-- Product 1: NilePure -->
+                <div class="product-card" data-category="dna">
+                    <div class="product-image">
+                        <span class="product-label">DNA</span>
+                        <img src="img/product1.png" alt="NilePure Genomic DNA Kit">
+                    </div>
+                    <div class="product-details">
+                        <h3 class="product-title">NilePure™ Genomic DNA Kit</h3>
+                        <p class="product-desc">Optimized for rapid extraction of high-yield genomic DNA. Designed for broad sample range compatibility and superior downstream performance.</p>
+                        <a href="#" class="product-link">View Details <i class="fa-solid fa-arrow-right"></i></a>
+                    </div>
+                </div>
+
+                <!-- Product 2: RiverScript -->
+                <div class="product-card" data-category="rna">
+                    <div class="product-image">
+                        <span class="product-label">RNA</span>
+                        <img src="img/product2.png" alt="RiverScript Viral RNA Kit">
+                    </div>
+                    <div class="product-details">
+                        <h3 class="product-title">RiverScript™ Viral RNA Kit</h3>
+                        <p class="product-desc">High-efficiency viral RNA extraction for diagnostics. Features a patented silica membrane to ensure high purity and low DNA contamination.</p>
+                        <a href="#" class="product-link">View Details <i class="fa-solid fa-arrow-right"></i></a>
+                    </div>
+                </div>
+
+                <!-- Product 3: PharaoTaq -->
+                <div class="product-card" data-category="pcr">
+                    <div class="product-image">
+                        <span class="product-label">PCR Reagents</span>
+                        <img src="img/product3.png" alt="PharaoTaq Master Mix">
+                    </div>
+                    <div class="product-details">
+                        <h3 class="product-title">PharaoTaq™ Master Mix</h3>
+                        <p class="product-desc">2X concentrated master mix featuring hot-start Taq polymerase. Delivers robust amplification for complex targets with minimal setup time.</p>
+                        <a href="#" class="product-link">View Details <i class="fa-solid fa-arrow-right"></i></a>
+                    </div>
+                </div>
+                
+                <!-- Product 4: NileGen -->
+                <div class="product-card" data-category="dna">
+                    <div class="product-image">
+                        <span class="product-label">DNA</span>
+                        <img src="img/product4.png" alt="NileGen Plasmid Miniprep">
+                    </div>
+                    <div class="product-details">
+                        <h3 class="product-title">NileGen Plasmid Miniprep</h3>
+                        <p class="product-desc">Rapid isolation of high-copy plasmid DNA from E. coli.</p>
+                        <a href="#" class="product-link">View Details <i class="fa-solid fa-arrow-right"></i></a>
+                    </div>
+                </div>
+
+                <!-- Product 5: Total RNA Tissue Kit -->
+                <div class="product-card" data-category="rna">
+                    <div class="product-image">
+                        <span class="product-label">RNA</span>
+                        <img src="img/product5.png" alt="Total RNA Tissue Kit">
+                    </div>
+                    <div class="product-details">
+                        <h3 class="product-title">Total RNA Tissue Kit</h3>
+                        <p class="product-desc">Isolate intact total RNA from difficult tissue samples.</p>
+                        <a href="#" class="product-link">View Details <i class="fa-solid fa-arrow-right"></i></a>
+                    </div>
+                </div>
+
+                <!-- Product 6: Ladder & Loading Dye -->
+                <div class="product-card" data-category="pcr">
+                    <div class="product-image">
+                        <span class="product-label">PCR Reagents</span>
+                        <img src="img/product6.png" alt="Ladder & Loading Dye">
+                    </div>
+                    <div class="product-details">
+                        <h3 class="product-title">Ladder & Loading Dye</h3>
+                        <p class="product-desc">Pre-stained DNA ladders and 6x loading dyes.</p>
+                        <a href="#" class="product-link">View Details <i class="fa-solid fa-arrow-right"></i></a>
+                    </div>
+                </div>
+            </div>
+            
+            <div style="text-align: center; margin-top: 3rem;">
+                <a href="#" class="btn btn-outline">Download Full Catalogue</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- INSERTED: Lab Tools & Services Section -->
+    <section id="lab-tools" class="section-padding tools-section">
+        <div class="container">
+            <div class="section-title">
+                <h2>Lab Tools & Services</h2>
+                <p>Streamline your workflow with our free online calculators or request custom synthesis services.</p>
+            </div>
+
+            <div class="tools-container">
+                <!-- Left: Oligo Calculator Interface -->
+                <div class="calculator-card">
+                    <div class="calc-header">
+                        <h3>Oligo Property Calculator</h3>
+                        <span>v1.0.2</span>
+                    </div>
+
+                    <div class="calc-options">
+                        <div class="option-group">
+                            <label>Tm Calculation</label>
+                            <select id="tm-method">
+                                <option value="basic">Standard (Breslauer)</option>
+                                <option value="advanced">SantaLucia (More Accurate)</option>
+                            </select>
+                        </div>
+                        <div class="option-group">
+                            <label>GC Content</label>
+                            <select id="gc-opt">
+                                <option>Default</option>
+                                <option>Optimize Stability</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <div class="sequence-input-group">
+                        <label for="dna-sequence">DNA Sequence (5' &rarr; 3')</label>
+                        <textarea id="dna-sequence" placeholder="Enter sequence (e.g., ATCGGTTAAC...)"></textarea>
+                    </div>
+
+                    <div class="calc-footer">
+                        <div class="length-display">Length: <strong id="seq-length">0 bp</strong></div>
+                        <div class="calc-actions">
+                            <button class="btn btn-outline" style="border: 1px solid #cbd5e1; color: #64748b; padding: 8px 16px;" id="clear-btn">Clear</button>
+                            <button class="btn btn-primary" style="padding: 8px 20px;" id="analyze-btn">Analyze Sequence</button>
+                        </div>
+                    </div>
+
+                    <!-- Result Display Area -->
+                    <div class="calc-results" id="results-area">
+                        <div class="result-item">
+                            <span class="result-label">Melting Temp (Tm):</span>
+                            <span class="result-value" id="res-tm">-- °C</span>
+                        </div>
+                        <div class="result-item">
+                            <span class="result-label">GC Content:</span>
+                            <span class="result-value" id="res-gc">-- %</span>
+                        </div>
+                        <div class="result-item">
+                            <span class="result-label">Molecular Weight:</span>
+                            <span class="result-value" id="res-mw">-- g/mol</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Right: Services / Quick Links -->
+                <div class="services-card">
+                    <h3>Online Tools</h3>
+                    <p style="font-size: 0.9rem; color: var(--text-gray); margin-bottom: 1.5rem;">Access our suite of bioinformatics tools.</p>
+
+                    <div class="services-list">
+                        <!-- Updated to onclick -->
+                        <div class="service-item" onclick="openModal('modal-converter')">
+                            <div class="service-icon"><i class="fa-solid fa-exchange-alt"></i></div>
+                            <div class="service-info">
+                                <h4>DNA/RNA Converter</h4>
+                                <p>Transcribe & Translate</p>
+                            </div>
+                        </div>
+
+                        <div class="service-item" onclick="openModal('modal-pairer')">
+                            <div class="service-icon"><i class="fa-solid fa-wheat-alt"></i></div>
+                            <div class="service-info">
+                                <h4>Primer Pairer</h4>
+                                <p>Find Reverse Complement</p>
+                            </div>
+                        </div>
+
+                        <div class="service-item" onclick="openModal('modal-blast')">
+                            <div class="service-icon"><i class="fa-solid fa-search"></i></div>
+                            <div class="service-info">
+                                <h4>BLAST Search</h4>
+                                <p>Nucleotide Database</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div style="margin-top: 2rem; padding-top: 2rem; border-top: 1px solid #f1f5f9;">
+                        <h3>Custom Services</h3>
+                        <p style="font-size: 0.9rem; color: var(--text-gray); margin-bottom: 1rem;">Need synthesis or sequencing?</p>
+                        <a href="#" class="btn btn-outline" style="width: 100%;">Request Quote</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- END INSERTED SECTION -->
+
+    <!-- Technology / About Section -->
+    <section id="technology" class="section-padding science-section">
+        <div class="container science-container">
+            <div class="science-img">
+                <img src="img/who are us.png">
+            </div>
+            <div class="science-text">
+                <h2>Life from the Nile.</h2>
+                <p>The Nile has been the source of life for millennia. At NileGen, we channel this legacy into the molecular era.</p>
+                <p>Founded by Egyptian biotechnologists, NileGen addresses a critical gap: the need for high-quality, locally produced molecular kits that withstand shipping logistics and meet international standards. Our kits are optimized for the specific needs of regional research centers and hospitals.</p>
+                
+                <div class="stat-grid">
+                    <div class="stat-item">
+                        <h4>99.9%</h4>
+                        <span>Purity Standard</span>
+                    </div>
+                    <div class="stat-item">
+                        <h4>50+</h4>
+                        <span>Countries Served</span>
+                    </div>
+                    <div class="stat-item">
+                        <h4>24h</h4>
+                        <span>Expedited Shipping</span>
+                    </div>
+                    <div class="stat-item">
+                        <h4>10k+</h4>
+                        <span>Happy Labs</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section id="contact" class="section-padding cta-section">
+        <div class="container cta-content">
+            <h2>Ready to enhance your research?</h2>
+            <p>Join leading laboratories worldwide that trust NileGen for their critical workflows. Get a sample kit today or request a custom quote.</p>
+            <div class="hero-buttons" style="justify-content: center;">
+                <a href="#" class="btn btn-white">Request Sample</a>
+                <a href="#" class="btn btn-outline" style="border-color: white; color: white;">Contact Sales</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                <a href="#" class="logo">
+                        <!-- Logo Image in Header -->
+                        <img src="img/white.png" alt="NileGen Logo">
+                        <div class="logo-text-footer">
+                            NileGen.
+                            <span class="logo-tagline-footer">Life from the Nile</span>
+                        </div>
+                    </a>
+                    <p>Empowering scientists with the tools to discover life's secrets. High-quality reagents for a better tomorrow.</p>
+                    <div class="social-icons">
+                        <a href="https://x.com/NileGen11821" aria-label="Twitter"><i class="fa-brands fa-x"></i></a>
+                        <a href="https://www.linkedin.com/in/nilegen/" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+                        <a href="https://www.facebook.com/profile.php?id=61585712510852" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+                        <a href="https://www.instagram.com/nilegen/" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                    </div>
+                </div>
+                
+                <div class="footer-col">
+                    <h4>Products</h4>
+                    <ul>
+                        <li><a href="#">PCR Kits</a></li>
+                        <li><a href="#">RNA Extraction</a></li>
+                        <li><a href="#">DNA Extraction</a></li>
+                        <li><a href="#">Cloning Vectors</a></li>
+                        <li><a href="#">Enzymes</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h4>Company</h4>
+                    <ul>
+                        <li><a href="#">About Us</a></li>
+                        <li><a href="#">Careers</a></li>
+                        <li><a href="#">Quality Control</a></li>
+                        <li><a href="#">Distributors</a></li>
+                        <li><a href="#">News</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h4>Support</h4>
+                    <ul>
+                        <li><a href="#">Contact Us</a></li>
+                        <li><a href="#">Request a Quote</a></li>
+                        <li><a href="#">Technical Support</a></li>
+                        <li><a href="#">SDS Documents</a></li>
+                        <li><a href="#">Shipping Policy</a></li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; <span id="current-year"></span> NileGen Molecular Biology. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- --- MODALS (Inserted before script) --- -->
+
+    <!-- Modal 1: DNA/RNA Converter -->
+    <div id="modal-converter" class="modal">
+        <div class="modal-content">
+            <span class="close" onclick="closeModal('modal-converter')">&times;</span>
+            <h3>DNA/RNA Converter</h3>
+            <div class="modal-body">
+                <label>Input Sequence (DNA):</label>
+                <textarea id="conv-input" placeholder="Enter DNA sequence..."></textarea>
+                <button class="btn btn-primary" onclick="convertToRNA()">DNA &rarr; RNA</button>
+                <button class="btn btn-outline" onclick="convertToComplement()">Reverse Complement</button>
+                <div id="conv-result" class="tool-result"></div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Modal 2: Primer Pairer -->
+    <div id="modal-pairer" class="modal">
+        <div class="modal-content">
+            <span class="close" onclick="closeModal('modal-pairer')">&times;</span>
+            <h3>Primer Pairer</h3>
+            <p style="font-size:0.9rem; color:var(--text-gray); margin-bottom:10px;">Generates reverse complement for your input.</p>
+            <div class="modal-body">
+                <label>Primer Sequence (Forward):</label>
+                <textarea id="pairer-input" placeholder="Enter primer sequence..."></textarea>
+                <button class="btn btn-primary" onclick="generatePrimerPair()">Generate Pair</button>
+                <div id="pairer-result" class="tool-result"></div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Modal 3: BLAST Search -->
+    <div id="modal-blast" class="modal">
+        <div class="modal-content">
+            <span class="close" onclick="closeModal('modal-blast')">&times;</span>
+            <h3>NCBI BLAST Search</h3>
+            <p style="font-size:0.9rem; color:var(--text-gray); margin-bottom:10px;">Fetches top hits directly from NCBI API.</p>
+            <div class="modal-body">
+                <label>Query Sequence:</label>
+                <textarea id="blast-input" placeholder="Paste sequence to BLAST..."></textarea>
+                <div style="display:flex; align-items:center;">
+                    <button class="btn btn-primary" onclick="runBLAST()">Search NCBI Database</button>
+                    <div class="loader" id="blast-loader"></div>
+                </div>
+                <!-- Result Display for BLAST -->
+                <div id="blast-results-area" class="tool-result" style="display:block; overflow-x:auto; padding:0; background:transparent; margin-top:15px;">
+                    <div id="blast-status" style="font-size: 0.9rem; color: var(--text-gray);">Results will appear here.</div>
+                    <table class="blast-table" id="blast-table" style="display:none;">
+                        <thead>
+                            <tr>
+                                <th>Hit ID</th>
+                                <th>Accession</th>
+                                <th>Bit Score</th>
+                                <th>E-Value</th>
+                                <th>Definition</th>
+                            </tr>
+                        </thead>
+                        <tbody id="blast-tbody">
+                            <!-- Rows injected by JS -->
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- External JS File -->
+    <script src="JS/script.js"></script>
+</body>
+</html>
